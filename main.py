@@ -6,6 +6,8 @@ from sort.sort import *
 from util import get_car, read_license_plate, write_csv
 
 
+import utils.transport
+import utils.session
 results = {}
 
 mot_tracker = Sort()
